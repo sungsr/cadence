@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "notes": "新增歌词页右下角歌词设置按钮与四项菜单。\n新增歌词字号、延迟与对齐三项个性化设置。\n新增播放页更多菜单的字体与控件颜色入口。\n调整歌词景深模糊并提高未强调句可读性。\n调整暂停播放时歌词全清晰并平滑恢复景深。\n调整底部动作菜单按操作类型分组并加圆角卡。\n调整更新弹窗尺寸并扩大更新内容展示空间。\n修复居中歌词强调放大时向下探出的问题。\n说明更新内容按四类分组展示并兼容纯文本。",
-  "url": "https://github.com/sungsr/cadence/releases/tag/0.8.0",
-  "apkUrl": "https://github.com/sungsr/cadence/releases/download/0.8.0/Cadence-0.8.0.apk"
+  "version": "0.8.1",
+  "notes": "新增搜索艺人结果专辑数量标注。\n调整歌词页右下角图标为歌词相关符号。\n调整深色主题与播放页白色文字为纯白。\n优化艺人详情页长列表滚动稳定性与封面内存占用。\n修复搜索艺人结果歌曲与专辑数量显示为零的问题。\n修复艺人详情页专辑数量重复统计的问题。\n修复专辑详情参与艺术家仅显示专辑艺人的问题。\n修复非专辑详情页出现碟号分节的问题。\n修复搜索结果进入详情后返回动画缺失的问题。\n说明顶部圆形按钮通透样式将于后续界面调整处理。",
+  "url": "https://github.com/sungsr/cadence/releases/tag/0.8.1",
+  "apkUrl": "https://github.com/sungsr/cadence/releases/download/0.8.1/Cadence-0.8.1.apk"
 }
